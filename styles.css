@@ -1131,9 +1131,6 @@ textarea {
     padding-top: 2.5rem;
   }
 
-  .hero-media {
-    order: -1;
-  }
 
   .hero {
     min-height: auto;
